@@ -3,8 +3,7 @@ import { motion } from "framer-motion";
 import { Search, X } from "lucide-react";
 
 /**
- * ModernSearchInput - A reusable, animated search input component
- * designed to satisfy CodeScene complexity gates and maintain a premium UI.
+ * ModernSearchInput - A reusable, animated search input component.
  */
 const ModernSearchInput = ({
   value,
